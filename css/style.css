@@ -1,0 +1,1041 @@
+/*
+* Prefixed by https://autoprefixer.github.io
+* PostCSS: v8.4.14,
+* Autoprefixer: v10.4.7
+* Browsers: last 4 version
+*/
+
+/* http://meyerweb.com 
+   v2.0 | 20110126
+   License: none (public domain)
+*/
+
+html, body, div, span, applet, object, iframe,
+h1, h2, h3, h4, h5, h6, p, blockquote, pre,
+a, abbr, acronym, address, big, cite, code,
+del, dfn, em, img, ins, kbd, q, s, samp,
+small, strike, strong, sub, sup, tt, var,
+b, u, i, center,
+dl, dt, dd, ol, ul, li,
+fieldset, form, label, legend,
+table, caption, tbody, tfoot, thead, tr, th, td,
+article, aside, canvas, details, embed, 
+figure, figcaption, footer, header, hgroup, 
+menu, nav, output, ruby, section, summary,
+time, mark, audio, video {
+	margin: 0;
+	padding: 0;
+	border: 0;
+	font-size: 100%;
+	font: inherit;
+	vertical-align: baseline;
+}
+/* HTML5 display-role reset for older browsers */
+article, aside, details, figcaption, figure, 
+footer, header, hgroup, menu, nav, section {
+	display: block;
+}
+body {
+	line-height: 1;
+}
+ol, ul {
+	list-style: none;
+}
+blockquote, q {
+	quotes: none;
+}
+blockquote:before, blockquote:after,
+q:before, q:after {
+	content: '';
+	content: none;
+}
+table {
+	border-collapse: collapse;
+	border-spacing: 0;
+}
+
+/* lato-regular - latin */
+@font-face {
+  font-display: swap; /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+  font-family: 'Lato';
+  font-style: normal;
+  font-weight: 400;
+  src: url('../fonts/lato-v25-latin-regular.woff2') format('woff2'); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+/* lato-700 - latin */
+@font-face {
+  font-display: swap; /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+  font-family: 'Lato';
+  font-style: normal;
+  font-weight: 700;
+  src: url('../fonts/lato-v25-latin-700.woff2') format('woff2'); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+/* lato-900 - latin */
+@font-face {
+  font-display: swap; /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+  font-family: 'Lato';
+  font-style: normal;
+  font-weight: 900;
+  src: url('../fonts/lato-v25-latin-900.woff2') format('woff2'); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+html {
+  -webkit-box-sizing: border-box ;
+          box-sizing: border-box ;
+}
+*, *::before, *::after {
+  -webkit-box-sizing: inherit;
+          box-sizing: inherit;
+}
+
+body {
+  font-family: 'Lato';
+  font-style: normal;
+  font-size: 16px;
+  font-weight: normal;
+  line-height: 1.2;
+  color: #102746;
+}
+
+.wrapper {
+  max-width: 1060px;
+  margin: 0 auto;
+  padding: 0 15px;
+}
+
+.wrapper-full {
+  max-width: 1262px;
+  margin: 0 auto;
+  padding: 0 15px;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+
+/* Header styles start */
+
+.header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  -webkit-transition: 0.3s linear;
+  -o-transition: 0.3s linear;
+  transition: 0.3s linear;
+  padding-bottom: 20px;
+  z-index: 999;
+}
+
+.header_active {
+  background-color: #0E1D28;
+}
+
+.header-wrapper {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -ms-flex-wrap: wrap;
+      flex-wrap: wrap;
+  -webkit-box-align: end;
+      -ms-flex-align: end;
+          align-items: flex-end;
+  -webkit-box-pack: justify;
+      -ms-flex-pack: justify;
+          justify-content: space-between;
+  padding-top: 56px;
+}
+
+.header-list {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -ms-flex-wrap: wrap;
+      flex-wrap: wrap;
+
+}
+
+
+.header-item {
+  margin-right: 82px;
+}
+
+.header-item:last-child {
+  margin-right: 0;
+}
+
+.header-link {
+  font-size: 18px;
+  line-height: 24px;
+  color: white;
+  text-decoration: none;
+
+}
+
+.header-link:hover, .header-link:focus, .header-link:active {
+  opacity: 75%;
+}
+
+.header-burger {
+  display: none;
+  width: 40px;
+  height: 28px;
+  position: relative;
+}
+
+.burger-line {
+  display: block;
+  width: 100%;
+  height: 2px;
+  background-color: white;
+  position: absolute;
+  left: 0;
+
+}
+
+.burger-line-first {
+  top: 0;
+}
+
+.burger-line-third {
+  bottom: 0;
+}
+
+.burger-line-second {
+  top: 50%;
+  -webkit-transform: translateY(-50%);
+      -ms-transform: translateY(-50%);
+          transform: translateY(-50%);
+}
+
+/* Header styles end */
+
+
+
+
+
+/* Intro styles start */
+
+
+.intro {
+  min-height: 100vh;
+  background: url(../images/bg-min.jpg) no-repeat center;
+  background-size: cover;
+  padding-top: 263px;
+  padding-bottom: 223px;
+}
+
+.intro-title {
+  font-size: 50px;
+  font-weight: 500;
+  line-height: 60px;
+  color: white;
+  max-width: 619px;
+  margin-bottom: 22px;
+}
+.intro-subtitle {
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 24px;
+  max-width: 546px;
+  color: white;
+  margin-bottom: 59px;
+}
+
+.search-form-info {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -ms-flex-wrap: wrap;
+      flex-wrap: wrap;
+}
+
+.search-form-field {
+  width: 297px;
+  background-color: transparent;
+  background: url(../images/Oval.svg) no-repeat left 8px;
+  background-size: 18px;
+  border: 0;
+  border-bottom: 2px solid #bfc0c5;
+  margin-right: 60px;
+  padding-left: 43px;
+  padding-bottom: 22px;
+  font-size: 18px;
+  font-weight: 500;
+  color: white;
+}
+
+.search-form-field::-webkit-input-placeholder {
+  font-size: 18px;
+  font-weight: 500;
+  color: white;
+}
+
+.search-form-field::-moz-placeholder {
+  font-size: 18px;
+  font-weight: 500;
+  color: white;
+}
+
+.search-form-field:-ms-input-placeholder {
+  font-size: 18px;
+  font-weight: 500;
+  color: white;
+}
+
+.search-form-field::-ms-input-placeholder {
+  font-size: 18px;
+  font-weight: 500;
+  color: white;
+}
+
+.search-form-field::placeholder {
+  font-size: 18px;
+  font-weight: 500;
+  color: white;
+}
+
+.search-form-submit {
+  padding: 15px 39px;
+  font-size: 24px;
+  font-weight: 500;
+  text-transform: uppercase;
+  line-height: 100%;
+  background-color: #1B7DFF;
+  color: white;
+  border: none;
+  height: 58px;
+}
+
+.search-form-submit:hover, .search-form-submit:focus, .search-form-submit:active {
+  cursor: pointer;
+  background: #1d62bc;
+}
+
+/* Intro styles end */
+
+
+/* Benefits styles start */
+
+.benefits {
+  margin-bottom: 131px;
+}
+
+.benefits-wrap {
+  max-width: 1262px ;
+  background-color: white;
+  margin: 0 auto;
+  -webkit-box-shadow: 0px 2px 20px rgba(21, 24, 36, 0.16);
+          box-shadow: 0px 2px 20px rgba(21, 24, 36, 0.16);
+  position: relative;
+}
+
+.benefits-title {
+  font-size: 35px;
+  font-weight: 500;
+  line-height: 42px;
+  padding: 93px 100px 88px 100px;
+  position: absolute;
+  top: 0;
+  left: 0;
+  -webkit-transform: translateY(-100%) ;
+      -ms-transform: translateY(-100%) ;
+          transform: translateY(-100%) ;
+  background-color: white;
+  width: 100%;;
+}
+
+.benefits-cards {
+  display: -ms-grid;
+  display: grid;
+  -ms-grid-columns: 1fr 55px 1fr 55px 1fr;
+  grid-template-columns: repeat(3, 1fr );
+  grid-column-gap: 55px;
+  padding: 0 100px;
+}
+
+.benefits-card {
+  -ms-grid-column-span: 1;
+  grid-column: span 1;
+  margin-bottom: 112px;
+}
+
+.benefits-card-pic {
+  padding-bottom: 37px;
+  max-width: 66px;
+}
+
+.benefits-card-img {
+  display: block;
+}
+
+.benefits-card-title {
+  font-weight: 500;
+  font-size: 18px;
+  line-height: 24px;
+  padding-bottom: 26px;
+}
+
+.description {
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 24px;
+  padding-bottom: 39px;
+}
+
+.benefits-card-more {
+  display: inline-block;
+  padding-right: 59px;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 24px;
+  color: #006DFE;
+  text-decoration: none;
+  background: url(../images/Shape.svg) no-repeat 95% center;
+  -webkit-transition: 0.2s all;
+  -o-transition: 0.2s all;
+  transition: 0.2s all;
+}
+
+.benefits-card-more:hover, .benefits-card-more:focus {
+  background: url(../images/Shape.svg) no-repeat 100% center;
+}
+
+
+/* Benefits styles end */
+
+
+
+
+/* Places style start */
+
+.places {
+  margin-bottom: 131px;
+}
+
+.section-title {
+  font-weight: 500;
+  font-size: 35px;
+  line-height: 42px;
+  position: relative;
+  padding-bottom: 10px;
+}
+
+.section-title::after {
+  display: block;
+  content: '';
+  position: absolute;
+  width: 253px;
+  height: 3px;
+  background-color: #006DFE;
+  bottom: 0px;
+  left: 0;
+}
+
+.places-title {
+  margin-right: 15px;
+}
+
+.caption {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -ms-flex-wrap: wrap;
+      flex-wrap: wrap;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+  -webkit-box-pack: justify;
+      -ms-flex-pack: justify;
+          justify-content: space-between;
+  margin-bottom: 36px;
+}
+
+.places-view {
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 24px;
+  text-decoration: none;
+  color: #006DFE;
+  padding-right: 59px;
+  background: url(../images/Shape.svg) no-repeat 95% center;
+}
+
+.places-view:hover, .places-view:focus {
+  opacity: 0.65;
+}
+
+.places-cards {
+  display: -ms-grid;
+  display: grid;
+  -ms-grid-columns: 1fr 10px 1fr 10px 1fr 10px 1fr 10px 1fr 10px 1fr;
+  grid-template-columns: repeat(6, 1fr);
+  grid-column-gap: 10px;
+  grid-row-gap: 10px;
+}
+.places-card {
+  position: relative;
+  overflow: hidden;
+}
+
+.places-card:hover .places-card-pic {
+  -webkit-transform: scale(1.05);
+      -ms-transform: scale(1.05);
+          transform: scale(1.05);
+}
+
+.places-card::after {
+  width: 100%;
+  height: 100%;
+  display: block;
+  content: '';
+  background-color: rgba(21, 24, 36, 0.4);
+  position: absolute;
+  top: 0;
+  left: 0;
+  z-index: 2;
+}
+
+.places-card-title {
+  font-size: 50px;
+  font-weight: 700;
+  line-height: 60px;
+  color: white;
+  position: absolute;
+  bottom: 27px;
+  left: 29px;
+  z-index: 3;
+}
+
+.places-card-size-lg {
+  -ms-grid-column-span: 3;
+  grid-column: span 3;
+}
+
+.places-card-size-sm {
+  -ms-grid-column-span: 2;
+  grid-column: span 2;
+}
+
+.places-card-pic {
+  width: 100%;
+  -webkit-transition: 0.3s all;
+  -o-transition: 0.3s all;
+  transition: 0.3s all;
+}
+
+.places-card-pic-size-lg {
+  height: 354px;
+  -o-object-fit: cover;
+     object-fit: cover;
+}
+
+.places-card-pic-size-sm {
+  height: 283px;
+  -o-object-fit: cover;
+     object-fit: cover;
+}
+
+.places-link {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 4;
+}
+/* Places style end */
+
+
+
+/* Nours style start */
+.tour-thumb {
+  width: 597px;
+}
+
+.tour-title {
+  font-size: 30px;
+  font-weight: 500;
+  line-height: 40px;
+  margin-bottom: 85px;
+}
+
+.tours {
+  margin-bottom: 139px;
+}
+
+.tour-info {
+  padding-left: 47px;
+}
+
+.tours-tour {
+  -ms-grid-columns: 1fr 108px 1fr;
+  grid-template-columns: repeat(2, 1fr);
+  grid-column-gap: 108px;
+  display: -ms-grid;
+  display: grid;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+  margin-bottom: 77px;
+}
+
+.tour-desc {
+  font-size: 16px;
+  margin-bottom: 58px;
+  max-width: 519px;
+  line-height: 24px;
+}
+
+.tour-more {
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 24px;
+  text-decoration: none;
+  color: #006DFE;
+  padding-right: 59px;
+  background: url(../images/Shape.svg) no-repeat right center ;
+}
+
+.tour-more:hover, .tour-more:focus {
+  opacity: 0.65;
+}
+/* Tours style end */
+
+
+/* Top style start */
+.top {
+  margin-bottom: 86px;
+}
+
+.top-title {
+  margin-bottom: 54px;
+}
+
+.top-cards {
+  display: -ms-grid;
+  display: grid;
+  -ms-grid-columns: 1fr 57px 1fr 57px 1fr 57px 1fr 57px 1fr 57px 1fr;
+  grid-template-columns: repeat(6, 1fr);
+  grid-column-gap: 57px;
+  grid-row-gap: 57px;
+}
+
+.top-card {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-orient: vertical;
+  -webkit-box-direction: normal;
+      -ms-flex-direction: column;
+          flex-direction: column;
+  -ms-grid-column-span: 2;
+  grid-column: span 2;
+}
+
+.top-card-pic {
+  position: relative;
+  margin-bottom: 45px;
+}
+
+.top-card-stats {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -ms-flex-wrap: wrap;
+      flex-wrap: wrap;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  padding: 16px 25px;
+  background-color: #15182499;
+  -webkit-box-pack: end;
+      -ms-flex-pack: end;
+          justify-content: flex-end;
+}
+
+.top-card-title {
+  font-size: 18px;
+  font-weight: 500;
+  line-height: 24px;
+  color: white;
+  margin: 0 auto 0 0;
+}
+
+.top-card-likes {
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 24px;
+  padding-right: 20px;
+  background: url(../images/heart.svg) no-repeat right;
+  color: white;
+  margin-right: 14px;
+}
+
+.top-card-comments {
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 24px;
+  padding-right: 23px;
+  background: url(../images/comment.svg) no-repeat right;
+  color: white;
+}
+
+.top-card-desc {
+  margin-bottom: 31px;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 24px;
+}
+
+.top-card-more {
+  width: 118px;
+  text-decoration: none;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 100%;
+  padding: 12px 19px;
+  background-color: #006DFE;
+  color: white;
+  margin: auto 0 0 0;
+}
+
+.top-card-more:hover, .top-card-more:focus, .top-card-more:active {
+  background-color: #1d62bc;
+}
+
+/* Top style end */
+
+
+/* Videos style start */
+
+.videos {
+  width: 100%;
+}
+
+.videos-wrapper {
+  max-width: 1440px;
+  margin: 0 auto;
+  position: relative;
+}
+
+.video-item {
+  padding-top: 56.25%;
+}
+
+.video-element {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+}
+
+/* Videos style end */
+
+
+/* Footer styles start */
+.footer {
+  background-color: #0E1D28;
+  padding: 119px 0;
+  margin-top: 100px;
+}
+
+.footer-item {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -ms-flex-wrap: wrap;
+      flex-wrap: wrap;
+
+}
+
+.footer-ligo {
+  width: 50%;
+}
+
+.footer-nav {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -ms-flex-wrap: wrap;
+      flex-wrap: wrap;
+  -webkit-box-pack: justify;
+      -ms-flex-pack: justify;
+          justify-content: space-between;
+  width: 50%;
+}
+
+.footer-menu-title {
+  font-size: 18px;
+  font-weight: 500;
+  line-height: 24px;
+  color: white;
+}
+
+.footer-menu-link {
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 24px;
+  color: white;
+  text-decoration: none;
+}
+
+.footer-menu-link:hover, .footer-menu-link:focus, .footer-menu-link:active {
+  opacity: 0.7;
+}
+
+/* Footer styles end */
+
+
+/* Media start */
+
+@media screen and (max-width:960px) {
+  .benefits {
+    margin-bottom: 75px;
+  }
+  .benefits-card {
+    margin-bottom: 50px;
+  }
+  .search-form-field {
+    margin-bottom: 25px;
+  }
+  .benefits-cards {
+    padding: 0 15px;
+    grid-column-gap: 35px;
+  }
+  .benefits-title {
+    padding: 55px 15px;
+  }
+  .benefits-wrap {
+    -webkit-box-shadow: none;
+            box-shadow: none;
+  }
+  .places-card-size-lg {
+    -ms-grid-column-span: 6;
+    grid-column: span 6;
+  }
+  .places-card-size-sm {
+    -ms-grid-column-span: 6;
+    grid-column: span 6;
+  }
+  .tours-tour {
+    grid-column-gap: 35px;
+  }
+  .tour-info {
+    padding-left: 0;
+  }
+  .tour-title {
+    margin-bottom: 15px;
+  }
+  .tour-desc {
+    margin-bottom: 15px;
+  }
+  .top-cards {
+    grid-column-gap: 25px;
+    grid-row-gap: 55px;
+  }
+  .top-card {
+    -ms-grid-column-span: 3;
+    grid-column: span 3;
+  }
+  .top-card-pic {
+    margin-bottom: 25px;
+  }
+  .footer {
+    padding: 50px;
+  }
+}
+
+
+@media screen and (max-width:768px) {
+  .section-title::after {
+    width: 78px;
+  }
+  .section-title {
+    margin-bottom: 25px;
+  }
+  .header-burger {
+    display: block;
+  }
+  .header-wrapper {
+    padding-top: 28px;
+  }
+  .header-nav {
+    width: 100%;
+    height: 100%;
+    position: fixed;
+    top: 0;
+    left: 0;
+    background-color: black;
+    z-index: 10;
+    padding: 75px;
+    -webkit-transform: translateX(100%);
+        -ms-transform: translateX(100%);
+            transform: translateX(100%);
+    -webkit-transition: 0.2s linear;
+    -o-transition: 0.2s linear;
+    transition: 0.2s linear;
+  }
+  .header-nav-active {
+    -webkit-transform: translateX(0);
+        -ms-transform: translateX(0);
+            transform: translateX(0);
+  }
+  .header-item {
+    width: 100%;
+    margin-right: 0;
+    margin-bottom: 30px;
+  }
+  .header-item:last-child {
+    margin-bottom: 0;
+  }
+  .header-link {
+    font-size: 42px;
+    line-height: 48px;
+  }
+  .header-nav-close {
+    width: 40px;
+    height: 40px;
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    z-index: 11;
+  }
+  .header-nav-close-line {
+    display: block;
+    width: 100%;
+    height: 2px;
+    background-color: white;
+    position: absolute;
+    top: 50%;
+
+  }
+  .header-nav-close-line:first-child {
+    -webkit-transform: translateY(-50%) rotate(45deg);
+        -ms-transform: translateY(-50%) rotate(45deg);
+            transform: translateY(-50%) rotate(45deg);
+  }
+  .header-nav-close-line:last-child {
+    -webkit-transform: translateY(-50%) rotate(-45deg);
+        -ms-transform: translateY(-50%) rotate(-45deg);
+            transform: translateY(-50%) rotate(-45deg);
+  }
+  .search-form-field {
+    margin-right: 0;
+    width: 100%;
+    padding-bottom: 12px;
+    background: transparent url(../images/Oval.svg) no-repeat left 2px;
+  }
+  .search-form-field::-webkit-input-placeholder {
+    font-size: 16px;
+  }
+  .search-form-field::-moz-placeholder {
+    font-size: 16px;
+  }
+  .search-form-field:-ms-input-placeholder {
+    font-size: 16px;
+  }
+  .search-form-field::-ms-input-placeholder {
+    font-size: 16px;
+  }
+  .search-form-field::placeholder {
+    font-size: 16px;
+  }
+
+  .intro {
+    padding-top: 125px;
+  }
+  .intro-title {
+    font-size: 32px;
+    line-height: 48px;
+  }
+  .intro-subtitle {
+    font-size: 14px;
+  }
+
+  .search-form-submit {
+    width: 100%;
+
+  }
+
+  .benefits {
+    margin-bottom: 36px;
+  }
+
+  .benefits-card {
+    -ms-grid-column-span: 3;
+    grid-column: span 3;
+    margin-bottom: 40px;
+  }
+  .benefits-card-pic {
+    margin-bottom: 0px;
+  }
+  .benefits-card-title {
+    margin-bottom: 12px;
+  }
+  .benefits-card-desc {
+    margin-bottom: 20px;
+  }
+  .places {
+    margin-bottom: 80px;
+  }
+  .places-card-pic-size-lg, .places-card-pic-size-sm {
+    height: 230px;
+  }
+  .places-view {
+    margin-bottom: 25px;
+  }
+  .caption {
+    margin-bottom: 0;
+  }
+  .tour-pic {
+    margin-bottom: 12px;
+  }
+  .tour-pic, .tour-info {
+    -ms-grid-column-span: 2;
+    grid-column: span 2;
+  }
+  .tour-pic-mob-first {
+    -ms-grid-row: -1;
+        grid-row-start: -1;
+  }
+  .tours {
+    margin-bottom: 80px;
+  }
+  .top-card {
+    -ms-grid-column-span: 6;
+    grid-column: span 6;
+  }
+  .top-card-stats {
+    max-width: 386px;
+  }
+  .top-card-desc {
+    margin-bottom: 15px;
+  }
+  .footer-ligo {
+    width: 100%;
+    margin-bottom: 24px;
+  }
+  .footer-nav {
+    width: 100%;
+  }
+  .footer-menu {
+    width: 50%;
+    margin-bottom: 24px;
+    
+  }
+}
+
+@media screen and (max-width: 500px) {
+  .header-nav {
+    padding: 75px 30px ;
+  }
+}
+
+/* Media end */
